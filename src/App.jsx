@@ -5,7 +5,7 @@ function App() {
   return (
     <div>
       <Navbar /> {/* ← This line makes the import "used" */}
-      <h1>Welcome to Swift Cell</h1>
+      <h1></h1>
     </div>
   );
 }
